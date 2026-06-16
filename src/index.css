@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import "tailwindcss";
+
+*{
+      font-family: "Poppins", sans-serif;
+
+}
+
+.brand-card {
+  @apply bg-slate-800 border border-slate-700 rounded-2xl p-8 text-center transition-all duration-300;
+}
+
+.brand-card:hover {
+  @apply border-blue-500 -translate-y-2;
+}
+
+.brand-card h3 {
+  @apply text-2xl font-bold text-white;
+}
+
+.brand-card span {
+  @apply text-slate-400;
+}
+
+.brand-card.active {
+  @apply border-blue-500 bg-slate-800;
+}
+.service-card {
+  @apply bg-slate-900 border border-slate-800 rounded-3xl p-8 transition-all duration-300;
+}
+
+.service-card:hover {
+  @apply border-blue-500 -translate-y-2;
+}
+
+.service-card i {
+  @apply text-4xl text-blue-500 mb-6;
+}
+
+.service-card h3 {
+  @apply text-white text-2xl font-semibold mb-4;
+}
+
+.service-card p {
+  @apply text-slate-400 leading-7;
+}
